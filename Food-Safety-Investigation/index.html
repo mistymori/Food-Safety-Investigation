@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>餐飲業職災調查室</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.6 'Noto Sans TC',system-ui,sans-serif;color:#22191A;background-color:#F1EEE9;background-image:linear-gradient(90deg,rgba(0,0,0,.045) 2px,transparent 2px),linear-gradient(rgba(0,0,0,.045) 2px,transparent 2px);background-size:64px 32px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,14px)}
+.top{background:#2B2B2B;color:#fff}
+.top::after{content:"";display:block;height:10px;background:repeating-linear-gradient(-45deg,#F2C230 0 14px,#1A1A1A 14px 28px)}
+.top .wrap{padding-top:34px;padding-bottom:26px}
+h1{margin:0;font-size:clamp(32px,6vw,54px);font-weight:900;line-height:1.08}
+.top p{margin:10px 0 0;opacity:.85;max-width:640px}
+main{padding:40px 0 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:10px;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 12px 26px rgba(0,0,0,.08);transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card:focus-visible{outline:4px solid #F2C230;outline-offset:3px}
+.band{padding:18px 20px;color:#fff}
+.band span{display:inline-block;background:#fff;border-radius:999px;padding:2px 12px;font-weight:900;font-size:14px}
+.band b{display:block;font-size:26px;font-weight:900;margin-top:8px}
+.body{padding:0 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.body p{margin:0;color:#5A4F4B}
+.go{margin-top:auto;font-weight:900}
+.how{margin-top:34px;background:#fff;border-radius:16px;padding:22px 24px}
+.how h2{margin:0 0 8px;font-size:20px}
+.how ol{margin:0;padding-left:22px}
+.note{color:#6B5E5A;font-size:13px;margin-top:22px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<h1>餐飲業職災調查室</h1>
+<p>改編自餐飲門店實際的職業災害案例。找出現場的危險、分析事故原因、提出改善對策，完成一份職災調查報告。</p>
+</div></header>
+<main class="wrap">
+<div class="grid">
+<a class="card" href="level1/"><div class="band" style="background:#C8321E"><span style="color:#C8321E">第一關</span><b>熱油危機</b></div><div class="body"><p>開店前的內場。油炸、熱湯與蒸氣造成的燙傷事故。</p><p>玩法：大家來找碴</p><span class="go" style="color:#A32614">開始調查 →</span></div></a>
+<a class="card" href="level2/"><div class="band" style="background:#0E6F6E"><span style="color:#0E6F6E">第二關</span><b>刀口危機</b></div><div class="body"><p>午後備料時段。刨肉機、刀具與設備造成的切割傷事故。</p><p>玩法：設備點檢</p><span class="go" style="color:#0A5655">開始調查 →</span></div></a>
+<a class="card" href="level3/"><div class="band" style="background:#1F5FA8"><span style="color:#1F5FA8">第三關</span><b>冷凍庫滑倒</b></div><div class="body"><p>收班清潔時段。冷凍庫與內場走道的滑倒、跌倒事故。</p><p>玩法：大家來找碴</p><span class="go" style="color:#174C88">開始調查 →</span></div></a>
+</div>
+<section class="how">
+<h2>每一關的調查流程</h2>
+<ol>
+<li>找出危險：在現場插圖或設備上找出危險點</li>
+<li>原因分類：把事故原因分到直接原因、間接原因（不安全狀況、不安全動作）、基本原因</li>
+<li>改善對策：依危害控制層級（取代、工程面、管理面、防護具），把對策放到對應的原因下方</li>
+<li>調查報告：產出完整的職災調查報告</li>
+</ol>
+</section>
+<p class="note">案例改編自餐飲業實務經驗，人物與場景皆為虛構。法規內容請以全國法規資料庫公告為準。</p>
+</main>
+</body>
+</html>
